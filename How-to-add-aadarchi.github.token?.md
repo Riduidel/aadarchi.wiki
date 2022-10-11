@@ -44,14 +44,6 @@ Example of settings.xml :
           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
           xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd">
 
-      <servers>
-         <server>
-            <id>aadarchi.github.token</id>
-            <username>your username</username>
-            <password>your token</password>
-        </server>
-      </servers>
-
       <profiles>
           <profile>
             <id>aadarchi.github.token</id>
@@ -64,6 +56,14 @@ Example of settings.xml :
       <activeProfiles>
          <activeProfile>aadarchi.github.token</activeProfile>
       </activeProfiles>
+
+      <servers>
+         <server>
+            <id>aadarchi.github.token</id>
+            <username>your username</username>
+            <password>your token</password>
+        </server>
+      </servers>
     </settings>
 
 
