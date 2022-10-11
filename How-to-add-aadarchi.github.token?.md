@@ -33,9 +33,9 @@ To find effective settings, you can run `mvn help:effective-settings` command li
 If you don't have a settings.xml file, you can create it through your pom.xml: 
 Right click to your pom.xml -> go to Maven -> create settings.xml.
 
-* In **profile** section : create a profile `aadarchi.github.token`
-* in **server** section : add  your id(profile name), username, and your personal access token in **password**
-* In **activeProfiles** section : activate your `aadarchi.github.token` profile
+* In **profile** section : create a profile 
+* in **server** section : add  your id, username, and your personal access token in **password**
+* In **activeProfiles** section : activate your  profile
 
 Example of settings.xml : 
 
