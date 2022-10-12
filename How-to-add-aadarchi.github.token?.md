@@ -46,7 +46,7 @@ Example of settings.xml :
 
       <profiles>
           <profile>
-            <id>aadarchi.github.token</id>
+            <id>Profile</id>
             <activation>
                 <jdk>your jdk version</jdk>
             </activation>
@@ -54,12 +54,12 @@ Example of settings.xml :
       </profiles>
 
       <activeProfiles>
-         <activeProfile>aadarchi.github.token</activeProfile>
+         <activeProfile>Profile</activeProfile>
       </activeProfiles>
 
       <servers>
          <server>
-            <id>aadarchi.github.token</id>
+            <id></id>
             <username>your username</username>
             <password>your token</password>
         </server>
