@@ -6,9 +6,7 @@ To define this property, you have to :
 *  generate an access token on github
 *  add your access token on settings.xml
 
-
-
-**##First step : Generate your personal access token on github**
+## * **First step : Generate your personal access token on Github**
 
 In github, go to : 
 * Settings 
@@ -19,7 +17,7 @@ give a description name and select the scope you want to use.
 
 [Create a personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token)
 
-**## Second step : Add your personal access token in your settings.xml**
+## * **Second step : Add your personal access token in your settings.xml**
 
 Your settings.xml can be in : 
  - ${maven.home}/conf/settings.xml
