@@ -31,38 +31,36 @@ To find effective settings, you can run `mvn help:effective-settings` command li
 If you don't have a settings.xml file, you can create it through your pom.xml: 
 Right click to your pom.xml -> go to Maven -> create settings.xml.
 
-* In **profile** section : create a profile. It must be the same profile defined in pom.xml
-* in **server** section : add  your id, username, and your personal access token in **password**
-* In **activeProfiles** section : activate your  profile
+* In **profile** section : create a profile
+* In **properties** section : add your github login and personal access token properties and values
+* In **activeProfiles** section : activate your profile
 
-Example of settings.xml : 
+settings.xml : 
 
     <?xml version="1.0" encoding="UTF-8"?>
     <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
           xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0 http://maven.apache.org/xsd/settings-1.0.0.xsd">
-
-      <profiles>
+       <localRepository />
+       <interactiveMode />
+       <offline />
+       <pluginGroups />
+       <servers/>
+       <proxies />
+       <profiles>
           <profile>
-            <id>Profile</id>
-            <activation>
-                <jdk>your jdk version</jdk>
-            </activation>
+              <id>profile name</id>
+              <properties>
+                 <aadarchi.github.login>username</aadarchi.github.login>
+                 <aadarchi.github.token>token</aadarchi.github.token>
+              </properties>
           </profile>
-      </profiles>
-
-      <activeProfiles>
-         <activeProfile>Profile</activeProfile>
-      </activeProfiles>
-
-      <servers>
-         <server>
-            <id></id>
-            <username>your username</username>
-            <password>your token</password>
-        </server>
-      </servers>
+       </profiles>
+       <activeProfiles>
+           <activeProfile>profile</activeProfile>
+       </activeProfiles>
     </settings>
+
 
 
 > [settings.xml details](https://maven.apache.org/settings.html)
