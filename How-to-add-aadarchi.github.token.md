@@ -6,7 +6,7 @@ To define this property, you have to :
 *  generate an access token on github
 *  add your access token on settings.xml
 
-## * **First step : Generate your personal access token on Github**
+## * **First step : Generate your personal access token in Github**
 
 In github, go to : 
 * Settings 
