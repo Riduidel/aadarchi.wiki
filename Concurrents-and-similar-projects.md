@@ -15,6 +15,7 @@ The biggest advantage of using Doxygen is that you will have consistency through
 
 ### License and pricing
 
+Doxygen is a free software, released under the terms of the GNU General Public License
 
 ### Good ideas
 
