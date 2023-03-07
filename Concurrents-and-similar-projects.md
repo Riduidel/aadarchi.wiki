@@ -59,5 +59,8 @@ DocToolchain is open source.
 
 ### Good ideas
 
+Automatic diagrams and markdown
 
-### Bad ideas
+##Arc42 https://arc42.org/
+
+###Description
