@@ -64,3 +64,18 @@ Automatic diagrams and markdown
 ##Arc42 https://arc42.org/
 
 ###Description
+Arc42 offers a documentation in 12 points.
+It answers the following two questions in a pragmatic way and can be tailored to your specific needs : 
+* What should you document/communicate about your architecture?
+* How should you document/communicate?
+
+Its functioning : https://arc42.org/overview
+
+###License and pricing
+
+Arc42 is open source
+
+###Good ideas
+
+Arc42 is completely process-agnostic, and especially well-suited for lean and agile development approaches.
+
