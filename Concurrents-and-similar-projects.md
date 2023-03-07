@@ -28,7 +28,7 @@ Works best with C++, so diagrams generation seem to only work with this language
 
 ### Description
 
-Swimm allows developers to create Markdown documentation with templates and auto-suggestions, and then find them right beside their code, inline, visible in the IDE and Github. Docs being coupled to the code means Swimm can auto-update examples in your docs whenever the relevant code implementation changes.
+Swimm allows developers to create Markdown documentation with templates and auto-suggestions, and then find them right beside their code, inline, visible in the IDE and Github. Docs being coupled to the code means Swimm can auto-update examples in your docs whenever the relevant code implementation changes. It references documentation right within VSCode and in the documentation you can quote the code, which is automatically updated if any changes are committed to the repository.
 
 ### License and pricing
 
@@ -41,6 +41,11 @@ Swimm allows developers to create Markdown documentation with templates and auto
 ### Good ideas
 
 Unlike most other tools, Swimm can generate documentation without the need to conform to certain code structures or conventions or a need for adding inline code comments.
+
+### Bad ideas
+
+Explains the code point by point, not very precise diagrams. 13 points ?
+Architecture model unclear, available only from the IDE.
 
 ##Codex?
 
