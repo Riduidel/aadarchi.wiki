@@ -24,7 +24,7 @@ Interactive HTML based output
 
 Works best with C++, so diagrams generation seem to only work with this language
 
-##Swimm https://swimm.io/
+## Swimm https://swimm.io/
 
 ### Description
 
@@ -47,7 +47,7 @@ Unlike most other tools, Swimm can generate documentation without the need to co
 Explains the code point by point, not very precise diagrams. 13 points ?
 Architecture model unclear, available only from the IDE.
 
-##Doctoolchain https://doctoolchain.org/docToolchain/v2.0.x/
+## Doctoolchain https://doctoolchain.org/docToolchain/v2.0.x/
 
 ### Description
 
@@ -61,9 +61,9 @@ DocToolchain is open source.
 
 Automatic diagrams and markdown
 
-##Arc42 https://arc42.org/
+## Arc42 https://arc42.org/
 
-###Description
+### Description
 Arc42 offers a documentation in 12 points.
 It answers the following two questions in a pragmatic way and can be tailored to your specific needs : 
 * What should you document/communicate about your architecture?
@@ -71,11 +71,11 @@ It answers the following two questions in a pragmatic way and can be tailored to
 
 Its functioning : https://arc42.org/overview
 
-###License and pricing
+### License and pricing
 
 Arc42 is open source
 
-###Good ideas
+### Good ideas
 
 Arc42 is completely process-agnostic, and especially well-suited for lean and agile development approaches.
 
