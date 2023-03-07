@@ -12,20 +12,37 @@ The biggest advantage of using Doxygen is that you will have consistency through
 * Output example : https://www.doxygen.nl/manual/examples/qtstyle/html/class_q_tstyle___test.html
 * Diagram output : https://www.doxygen.nl/manual/examples/diagrams/html/annotated.html
 
-
 ### License and pricing
 
 Doxygen is a free software, released under the terms of the GNU General Public License
 
 ### Good ideas
 
-HTML based output
+Interactive HTML based output
 
 ### Cons
 
 Works best with C++, so diagrams generation seem to only work with this language
 
-##Swimm
+##Swimm https://swimm.io/
+
+### Description
+
+Swimm allows developers to create Markdown documentation with templates and auto-suggestions, and then find them right beside their code, inline, visible in the IDE and Github. Docs being coupled to the code means Swimm can auto-update examples in your docs whenever the relevant code implementation changes.
+
+### License and pricing
+
+3 different prices : 
+* Free : with one private repo, 5 users and 30 verification tests per month
+* Standard (8$/month) : Unlimited repos, 75 users, 100 tests
+* Pro (20$/month): Unlimited users, automatic auto-sync approval, unlimited tests
+* Link : https://swimm.io/pricing/
+
+### Good ideas
+
+Unlike most other tools, Swimm can generate documentation without the need to conform to certain code structures or conventions or a need for adding inline code comments.
+
+##Codex?
 
 #### [??] API documentation : https://swimm.io/learn/documentation-tools/documentation-generators-great-tools-you-should-know/ 
 
