@@ -119,7 +119,7 @@ Open source
 
 ### Bad ideas
 
-Only allows to create diagrams, no automatic generation. 
+Only allows to create diagrams with basic drag & drop, no automatic generation, no text. 
 
 ## Archipeg https://www.archipeg.com/
 
