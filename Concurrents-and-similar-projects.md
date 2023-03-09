@@ -100,12 +100,23 @@ IcePanel relies heavily on the so-called C4 model, created and preached by Simon
 
 ### Description
 
+There is not much of a description on their website, basically it's using the c4 model to create diagrams, without drag & drop and it updates without needing to be taken care of at each project modification.
+
 ### License and pricing
 * pricing link : https://carbide.dev/pricing
 * 2 different prices, free and 10$/month, the different being between the number os editors (3 or unlimited)
 
 ### Good ideas
 
-https://user-images.githubusercontent.com/33100097/223906642-340a1fd5-81e6-4c8c-9530-e0f2b6346b29.png
-
 Diagrams image export. Simple but can be useful
+
+## Archi https://www.archimatetool.com/
+
+### Description
+
+It's an open source modelling toolkit for creating ArchiMate models and sketches. The ArchiMate modelling language is an open and independent Enterprise Architecture standard that supports the description, analysis and visualisation of architecture within and across business domains.
+
+### License and Pricing
+
+Open source and free.
+
