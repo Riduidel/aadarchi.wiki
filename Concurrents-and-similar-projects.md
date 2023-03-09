@@ -120,3 +120,10 @@ It's an open source modelling toolkit for creating ArchiMate models and sketches
 
 Open source and free.
 
+### Bad Ideas
+
+It looks like it needs a specific language, Archi, to work. Diagrams are not automatically generated.
+
+## Gaphor
+
+### Description 
