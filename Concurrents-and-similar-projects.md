@@ -124,6 +124,35 @@ Open source and free.
 
 It looks like it needs a specific language, Archi, to work. Diagrams are not automatically generated.
 
-## Gaphor
+## Gaphor https://gaphor.org/#about
 
-### Description 
+### Description
+
+Gaphor is a UML, SysML, RAAML, and C4 modeling application. It is designed to be easy to use, while still being powerful. Gaphor implements a fully-compliant UML 2 data model, so it is much more than a picture drawing tool. You can use Gaphor to quickly visualize different aspects of a system as well as create complete, highly complex models.
+
+### License and Pricing
+
+Open source
+
+### Bad ideas
+
+Only allows to create diagrams, no automatic generation. 
+
+## Archipeg https://www.archipeg.com/
+
+### Description
+
+Knowledge of existing systems and integrations is necessary to understand how the organization functions. Archipeg helps cross-functional, technology-driven organizations connect the two worlds and make informed decisions.
+Its goal is to to bring together the different teams around a project, like developpers and business.
+"Centralize your enterprise knowledge assets by making them accessible for both contribution and consumption."
+
+### License and pricing
+
+There are 3 different fees : 
+* https://www.archipeg.com/pricing
+* Free, 1 user and 1 project
+* 26$ 10 users and 10 projects
+* 26.6$ unlimited
+
+
+
