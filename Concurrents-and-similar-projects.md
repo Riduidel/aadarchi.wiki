@@ -105,7 +105,7 @@ Open source and free.
 
 ### Bad Ideas
 
-It looks like it needs a specific language, Archi, to work. Diagrams are not automatically generated.
+Diagrams are not automatically generated, so you have to create them on your own. Templates can still be imported to help.
 
 ## Gaphor https://gaphor.org/#about
 
