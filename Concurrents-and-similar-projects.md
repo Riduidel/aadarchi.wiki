@@ -89,6 +89,10 @@ There is not much of a description on their website, basically it's using the c4
 
 Diagrams image export. Simple but can be useful
 
+### Bad ideas
+
+It's not automated. You have to write everyting your documentation needs for each component, container, code. So I personnaly found it slow and tedious to set up.
+
 ## Archi https://www.archimatetool.com/
 
 ### Description
