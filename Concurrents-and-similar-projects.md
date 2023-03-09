@@ -79,6 +79,8 @@ Arc42 is open source
 
 Arc42 is completely process-agnostic, and especially well-suited for lean and agile development approaches.
 
+## Using C4 model like aadarchi
+
 ## IcePanel https://icepanel.io/
 
 ### Description
@@ -93,3 +95,17 @@ With the C4 Model, you can zoom in & out of different levels of detail, dependin
 ### Good ideas
 
 IcePanel relies heavily on the so-called C4 model, created and preached by Simon Brown, like aadarchi.
+
+## Carbide https://carbide.dev/
+
+### Description
+
+### License and pricing
+* pricing link : https://carbide.dev/pricing
+* 2 different prices, free and 10$/month, the different being between the number os editors (3 or unlimited)
+
+### Good ideas
+
+https://user-images.githubusercontent.com/33100097/223906642-340a1fd5-81e6-4c8c-9530-e0f2b6346b29.png
+
+Diagrams image export. Simple but can be useful
