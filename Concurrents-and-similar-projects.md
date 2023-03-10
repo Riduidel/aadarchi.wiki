@@ -52,13 +52,11 @@ Its functioning : https://arc42.org/overview
 
 ### License and pricing
 
-Arc42 is open source
+Arc42 is open source and free
 
 ### Good ideas
 
 Arc42 is completely process-agnostic, and especially well-suited for lean and agile development approaches.
-
-## Using C4 model like aadarchi
 
 ## IcePanel https://icepanel.io/
 
@@ -68,8 +66,10 @@ IcePanel is an interactive modelling and diagramming tool that uses the [C4 mode
 With the C4 Model, you can zoom in & out of different levels of detail, depending on the audience you're communicating your designs to. Using modelling also removes a lot of the maintenance headache of keeping multiple diagrams up-to-date, as changes can sync automatically through all your diagrams.
 
 ### License and pricing
-* pricing link : https://icepanel.io/pricing
-* Monthly/annualy : 0$ or 50/$month / 40$/month
+There is a free service available, with only the c4 diagram modelling. 
+* Pricing link : https://icepanel.io/pricing
+* Monthly : 50/$month
+* Annualy : 40$/month
 
 ### Good ideas
 
