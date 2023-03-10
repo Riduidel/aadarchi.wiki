@@ -141,5 +141,9 @@ There are 3 different fees :
 * 26$ 10 users and 10 projects
 * 26.6$ unlimited
 
+## Conclusion so far
 
+Although the documentation tools focused on diagram modelling listed above all present interesting ideas (often in their details in specific features), at the end of the day they are all quite similar. 
+Pretty basic drag & drop, no written documentation, no diagrams automatic generation without creating markers within your code...
 
+That's why aadarchi presents something new and above all more complete and faster in terms of pure documentation than the other tools available like those listed above.
