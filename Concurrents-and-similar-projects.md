@@ -73,7 +73,11 @@ With the C4 Model, you can zoom in & out of different levels of detail, dependin
 
 ### Good ideas
 
-IcePanel relies heavily on the so-called C4 model, created and preached by Simon Brown, like aadarchi.
+IcePanel relies heavily on the C4 model, created and preached by Simon Brown, like aadarchi.
+
+### Bad ideas
+
+Even though the website interface is fluid and clear, it's still a basic drag & drop system.
 
 ## Carbide https://carbide.dev/
 
