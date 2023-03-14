@@ -71,7 +71,7 @@ Arc42 is completely process-agnostic, and especially well-suited for lean and ag
 ## IcePanel https://icepanel.io/
 
 ### Description
-IcePanel is an interactive modelling and diagramming tool that uses the [C4 model](http://www.c4model.com/) standard to provide a structured approach to easily communicate system architectures to your many audiences.
+IcePanel is an interactive modelling and diagramming tool that uses the C4 model standard to provide a structured approach to easily communicate system architectures.
 
 With the C4 Model, you can zoom in & out of different levels of detail, depending on the audience you're communicating your designs to. Using modelling also removes a lot of the maintenance headache of keeping multiple diagrams up-to-date, as changes can sync automatically through all your diagrams.
 
