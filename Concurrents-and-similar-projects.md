@@ -52,7 +52,7 @@ Automatic diagrams and markdown.
 ## Arc42 https://arc42.org/
 
 ### Description
-Arc42 offers a documentation in 12 points.
+Arc42 offers a documentation in 10 points, you can find a nice exemple here : https://hsc.aim42.org/documentation/hsc_arc42.html
 It answers the following two questions in a pragmatic way and can be tailored to your specific needs : 
 * What should you document/communicate about your architecture?
 * How should you document/communicate?
