@@ -38,8 +38,9 @@ Architecture model unclear, available only from the IDE.
 
 ### Description
 
-DocToolchain is a collection of scripts that makes it easy to create and maintain powerful technical documentation. Built on best-of-breed open source technologies, it delivers "the best docs toolchain so you don’t have to". The basis of docToolchain is the philosophy that software documentation should be treated in the same way as code together with the arc42 template for software architecture.
+DocToolchain is a collection of scripts that makes it easy to create and maintain powerful technical documentation. Built on best-of-breed open source technologies, it delivers "the best docs toolchain so you don’t have to". The basis of docToolchain is the philosophy that software documentation should be treated in the same way as code together with the arc42 template for software architecture and Asciidoc.
 
+Github repository : https://github.com/docToolchain/docToolchain
 ### License and pricing
 
 DocToolchain is open source.
