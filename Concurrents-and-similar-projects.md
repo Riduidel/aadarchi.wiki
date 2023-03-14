@@ -31,8 +31,8 @@ Unlike most other tools, Swimm can generate documentation without the need to co
 
 ### Bad ideas
 
-Explains the code point by point, not very precise diagrams. 13 points ?
-Architecture model unclear, available only from the IDE.
+Explains the code point by point, not in general, and there are no precise diagrams.
+Architecture model is not very clear, it's available only from the IDE.
 
 ## Doctoolchain https://doctoolchain.org/docToolchain/v2.0.x/
 
@@ -47,7 +47,7 @@ DocToolchain is open source.
 
 ### Good ideas
 
-Automatic diagrams and markdown
+Automatic diagrams and markdown.
 
 ## Arc42 https://arc42.org/
 
@@ -58,6 +58,7 @@ It answers the following two questions in a pragmatic way and can be tailored to
 * How should you document/communicate?
 
 Its functioning : https://arc42.org/overview
+Github reposirory : http://github.com/arc42
 
 ### License and pricing
 
