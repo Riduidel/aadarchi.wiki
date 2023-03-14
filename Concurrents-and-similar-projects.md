@@ -1,5 +1,13 @@
 # Introduction
 You will find here a list of projects similar to aadarchi, that is to say allowing the automatic generation of documentation of a project, in particular by integrating diagrams.
+* Swimm
+* Arc42
+* DocToolchain
+* IcePanel
+* Carbide
+* Archi
+* Gaphor
+* Archipeg
 
 # Similar projects
 
