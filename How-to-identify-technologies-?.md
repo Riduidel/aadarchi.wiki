@@ -8,6 +8,7 @@ We will conduct a serie of experiment. For each, we will use the following templ
 -> Ask people in forums, see the question below (yet to be posted)
 
 =============================
+
 Hello everyone !
 
 I'm working on a maven project called [aadarchi](https://stackoverflow.com). It's a Maven archetype allowing you to easily create your agile architecture documentation using a mix of C4, Asciidoc and PlantUML.
