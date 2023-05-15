@@ -23,6 +23,8 @@ So : What are your thoughts ?
 
 Thank you !
 
+https://stackoverflow.com/questions/76254973/research-work-for-you-what-is-a-technology
+
 ===============
 
 
