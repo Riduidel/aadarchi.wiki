@@ -33,6 +33,10 @@ While asking to Devs on Slack, I got this answer : "You might find some answers 
 https://about.gitlab.com/stages-devops-lifecycle/auto-devops/
 
 
+#Experiment 3 : 
+F.M (Zenika) -> https://stackshare.io/ ; Ask ChatGPT to list technologies ? ; Use a script to parse the site to get a list ?
+
+
 
 ===============
 
