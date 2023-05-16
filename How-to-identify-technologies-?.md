@@ -2,7 +2,7 @@ In order to provide good diagrams, we need to be able to automatically identify 
 
 We will conduct a serie of experiment. For each, we will use the following template.
 
-#Experiment 1 : Gathering opinions
+#Experiment 1 : Gathering opinions (interviews, forums)
 
 -> Ask devs in the agency
 -> Ask people in forums, see the question below (yet to be posted)
@@ -25,6 +25,13 @@ Thank you !
 
 --> QUESTION "OFF TOPIC", immediately closed.
 ![image](https://github.com/Riduidel/aadarchi/assets/33100097/4348b786-326e-4ad2-aae5-dd3219669ee9)
+
+#Experiment 2 : How does Gitlab Auto DevOps and other auto detect technologies ?
+
+While asking to Devs on Slack, I got this answer : "You might find some answers by looking at the way Gitlab Auto DevOps or Red Hat OpenShift "auto detects" the underlying language and technologies of a project." ~S.R
+
+https://about.gitlab.com/stages-devops-lifecycle/auto-devops/
+
 
 
 ===============
