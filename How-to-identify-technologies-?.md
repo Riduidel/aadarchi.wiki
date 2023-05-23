@@ -31,10 +31,11 @@ Thank you !
 While asking to Devs on Slack, I got this answer : "You might find some answers by looking at the way Gitlab Auto DevOps or Red Hat OpenShift "auto detects" the underlying language and technologies of a project." ~S.R
 
 https://about.gitlab.com/stages-devops-lifecycle/auto-devops/
+https://techdetector.de/welcome
 
 
 #Experiment 3 : 
-F.M (Zenika) -> https://stackshare.io/ ; Ask ChatGPT to list technologies ? ; Use a script to parse the site to get a list ?
+F.M (Zenika) -> https://stackshare.io/ or maybe https://techdetector.de/welcome ??; Ask ChatGPT to list technologies ? ; Use a script to parse the site to get a list ?
 
 
 
