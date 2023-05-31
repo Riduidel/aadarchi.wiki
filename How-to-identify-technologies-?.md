@@ -1,6 +1,6 @@
 In order to provide good diagrams, we need to be able to automatically identify technologies in model elements for which a package manager (Maven, NPM, pip, whatever) is used. How to do that ?
 
-#Experiment 1 : Gathering opinions (interviews, forums)
+# Experiment 1 : Gathering opinions (interviews, forums)
 
 To get ideas and opinions, we asked questions of the company's developers, as well as on various forums (Reddit, Discord, Stackoverflow (failed), développez.com (still awaiting validation)).
 Below is a summary of what was said.
@@ -34,11 +34,11 @@ Thank you !
 --> QUESTION "OFF TOPIC", immediately closed.
 ![image](https://github.com/Riduidel/aadarchi/assets/33100097/4348b786-326e-4ad2-aae5-dd3219669ee9)
 
-#Experiment 2 : Scrapping ?
+# Experiment 2 : Scrapping ?
 
 Suggested by a company dev, why don't we use a scraping script (Python Scrapy) to get the list of technologies on relevant sites ? For him, it was worth a shot to try it on https://stackshare.io/ or maybe https://techdetector.de/welcome
 
-#Experiment 3 : How does Gitlab Auto DevOps and other auto detect technologies ?
+# Experiment 3 : How does Gitlab Auto DevOps and other auto detect technologies ?
 
 While asking to Devs on Slack, I got this answer : "You might find some answers by looking at the way Gitlab Auto DevOps or Red Hat OpenShift "auto detects" the underlying language and technologies of a project." ~S.R
 
