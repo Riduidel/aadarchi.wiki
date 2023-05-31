@@ -34,7 +34,7 @@ Thank you !
 --> QUESTION "OFF TOPIC", immediately closed.
 ![image](https://github.com/Riduidel/aadarchi/assets/33100097/4348b786-326e-4ad2-aae5-dd3219669ee9)
 
-# Experiment 2 : Scrapping ?
+# Experiment 2 : Scraping ?
 
 Suggested by a company dev, why don't we use a scraping script (Python Scrapy) to get the list of technologies on relevant sites ? For him, it was worth a shot to try it on https://stackshare.io/ or maybe https://techdetector.de/welcome
 
