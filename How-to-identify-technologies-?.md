@@ -1,14 +1,24 @@
 In order to provide good diagrams, we need to be able to automatically identify technologies in model elements for which a package manager (Maven, NPM, pip, whatever) is used. How to do that ?
 
-We will conduct a serie of experiment. For each, we will use the following template.
-
 #Experiment 1 : Gathering opinions (interviews, forums)
 
--> Ask devs in the agency
--> Ask people in forums, see the question below (yet to be posted)
+To get ideas and opinions, we asked questions of the company's developers, as well as on various forums (Reddit, Discord, Stackoverflow (failed), développez.com (still awaiting validation)).
+Below is a summary of what was said.
+
+In general, the devs we interviewed didn't have a clear opinion, but had some interesting ideas. 
+It was recommended that we visit a number of sites and forums to see what technologies were listed.
+* Stackoverflow tech tags
+* Stacks from stackshare.io
+* Techempower
+* Github/google Advanced Search [Reddit](https://www.reddit.com/r/AskProgramming/comments/13vkaj9/how_to_identify_technologies/)
+* ChatGPT
+* Gitlab Auto Devops and RedHat OpenShift auto detection of technologies.
+
+As for the devs interviewed directly, the most common response was that when it comes to an architecture doc, the name of the language(s) and frameworks is enough.
+Which is relevant, of course, but not precise enough.
 
 =============================
-
+#Forum message template
 Hello everyone !
 
 I'm working on a maven project called aadarchi. It's a Maven archetype allowing you to easily create your agile architecture documentation using a mix of C4, Asciidoc and PlantUML.
@@ -24,16 +34,17 @@ Thank you !
 --> QUESTION "OFF TOPIC", immediately closed.
 ![image](https://github.com/Riduidel/aadarchi/assets/33100097/4348b786-326e-4ad2-aae5-dd3219669ee9)
 
-#Experiment 2 : How does Gitlab Auto DevOps and other auto detect technologies ?
+#Experiment 2 : Scrapping ?
+
+Suggested by a company dev, why don't we use a scraping script (Python Scrapy) to get the list of technologies on relevant sites ? For him, it was worth a shot to try it on https://stackshare.io/ or maybe https://techdetector.de/welcome
+
+#Experiment 3 : How does Gitlab Auto DevOps and other auto detect technologies ?
 
 While asking to Devs on Slack, I got this answer : "You might find some answers by looking at the way Gitlab Auto DevOps or Red Hat OpenShift "auto detects" the underlying language and technologies of a project." ~S.R
 
 https://about.gitlab.com/stages-devops-lifecycle/auto-devops/
 https://techdetector.de/welcome
 
-
-#Experiment 3 : 
-F.M (Zenika) -> https://stackshare.io/ or maybe https://techdetector.de/welcome ??; Ask ChatGPT to list technologies ? ; Use a script to parse the site to get a list ?
 
 
 
