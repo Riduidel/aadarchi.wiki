@@ -45,8 +45,10 @@ While asking to Devs on Slack, I got this answer : "You might find some answers 
 https://about.gitlab.com/stages-devops-lifecycle/auto-devops/
 https://techdetector.de/welcome
 
+# Experiment 4 :
 
-
+In the end, we decided that scraping the sites seems like a good solution, in order to recover as many technologies as possible on the most objective criteria possible. But we decided to do it in a more complete way, and on two different sites: mvnrepository and stackoverflow.
+We used 2 tools, scrapy (python) for mvnrepository and a RestAPI for stackoverflow, filtering technologies according to their popularity.
 
 ===============
 
